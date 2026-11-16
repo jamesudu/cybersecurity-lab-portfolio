@@ -1,6 +1,6 @@
 # Cybersecurity Lab Portfolio — James Udu Ebah
 
-400-level IT student, Federal University Dutse, Faculty of Computing. Hands-on cybersecurity operations training built in a real, self-hosted VirtualBox lab — not a cloud sandbox — following the **DSA Cybersecurity Lab** workbook series plus ThinkCloudly ethical hacking modules.
+IT student, Federal University Dutse, Faculty of Computing. Hands-on cybersecurity operations training built in a real, self-hosted VirtualBox lab — not a cloud sandbox — following the **DSA Cybersecurity Lab** workbook series plus ThinkCloudly ethical hacking modules.
 
 ## Lab environment
 - **Kali Linux** (192.168.56.10) — attacker workstation
