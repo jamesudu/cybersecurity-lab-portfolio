@@ -25,4 +25,4 @@ Each module folder has its own README with the actual commands run, real output 
 Every exercise follows the same discipline: state what you did, show the actual evidence (packet capture, log line, console output), and **explicitly say what that evidence does and does not prove.** Several modules (06, 08 → 10) are deliberately two-stage: an earlier exercise exposes a real gap (e.g. "this only proves the rule engine works, not that anything is actually being monitored"), and a later one closes it with a harder, more realistic version of the same task. That progression — and the troubleshooting involved in getting there (resource contention, config typos, network persistence, stale state) — is the part of this portfolio most worth reading.
 
 ## Supervision
-Coursework supervised by Mr. Abba Dauda, Federal University Dutse.
+Project supervised by Mr. Ayomide Ojo Incubator Hub DSA 2.0
